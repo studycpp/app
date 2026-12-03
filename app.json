@@ -1,15 +1,15 @@
 {
   "apps": [
-    { "name":"FastAskAI(快速问AI)v1.16",
-      "version_code":116,
-      "version_filename":"fastaskai_v1.16.apk",
-      "version_info":"FastAskAI is a free app that allows you to communicate with AI models by voice\n快速问AI(FastAskAI)是免费app,你可以用语音方式和AI大模型进行交流",
+    { "name":"RecordBloodPressure(记录血压)v1.00",
+      "version_code":100,
+      "version_filename":"recordbloodpressure_v1.00.apk",
+      "version_info":"RecordBloodPressure is a free app that helps you track your blood pressure and heart rate, compiles statistical data, supports multiple languages, and facilitates data import and export\n记录血压recordbloodpressure是免费app.可以帮助你记录血压和心率,并统计数据,支持多国语言和数据导入导出",
       "download_url":"https://pan.quark.cn/s/317a305c9afc",
-      "version_icon":"https://gitee.com/studycpp/fastaskai/raw/master/pic/icon_large.webp",
-      "version_picture":"https://gitee.com/studycpp/fastaskai/raw/master/pic/cn1.webp",
-      "download_url2":"https://github.com/studycpp/fastaskai/releases/download/v1.16/fastaskai_v1.16.apk",
-      "version_icon2":"https://raw.githubusercontent.com/studycpp/fastaskai/main/pic/icon_large.webp",
-      "version_picture2":"https://raw.githubusercontent.com/studycpp/fastaskai/main/pic/en1.webp"
+      "version_icon":"https://gitee.com/studycpp/recordbloodpressure/raw/master/pic/icon_large.webp",
+      "version_picture":"https://gitee.com/studycpp/recordbloodpressure/raw/master/pic/cn1.webp",
+      "download_url2":"https://github.com/studycpp/recordbloodpressure/releases/download/v1.00/recordbloodpressure_v1.00.apk",
+      "version_icon2":"https://raw.githubusercontent.com/studycpp/recordbloodpressure/main/pic/icon_large.webp",
+      "version_picture2":"https://raw.githubusercontent.com/studycpp/recordbloodpressure/main/pic/en1.webp"
     },
 
     { "name":"RecordTodayDid(记录今天做了)v2.03",
@@ -48,6 +48,18 @@
       "version_picture2":"https://raw.githubusercontent.com/studycpp/topwisdom/main/pic/cn1.webp"
     },
 
+    { "name":"FastAskAI(快速问AI)v1.16",
+      "version_code":116,
+      "version_filename":"fastaskai_v1.16.apk",
+      "version_info":"FastAskAI is a free app that allows you to communicate with AI models by voice\n快速问AI(FastAskAI)是免费app,你可以用语音方式和AI大模型进行交流",
+      "download_url":"https://pan.quark.cn/s/317a305c9afc",
+      "version_icon":"https://gitee.com/studycpp/fastaskai/raw/master/pic/icon_large.webp",
+      "version_picture":"https://gitee.com/studycpp/fastaskai/raw/master/pic/cn1.webp",
+      "download_url2":"https://github.com/studycpp/fastaskai/releases/download/v1.16/fastaskai_v1.16.apk",
+      "version_icon2":"https://raw.githubusercontent.com/studycpp/fastaskai/main/pic/icon_large.webp",
+      "version_picture2":"https://raw.githubusercontent.com/studycpp/fastaskai/main/pic/en1.webp"
+    },
+    
     { "name":"app and soft discuss forum(应用和软件论坛)",
       "version_code":100,
       "version_filename":"index.php",
