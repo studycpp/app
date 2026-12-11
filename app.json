@@ -1,16 +1,17 @@
 {
   "apps": [
-      { "name":"NewSanguoWar(新卧龙制霸)v1.00",
-      "version_code":100,
-      "version_filename":"newsanguowar_v1.00.apk",
+      { "name":"NewSanguoWar(新卧龙制霸)v2.10",
+      "version_code":210,
+      "version_filename":"newsanguowar_v2.10.apk",
       "version_info":"New Wolong: Strategic Hegemony is a strategy game set in the Three Kingdoms era. You are no longer the strategist but the lord yourself, managing economy, generals, diplomacy and armies, sending troops to take cities until the realm is unified.\n《新卧龙制霸》是一款以三国时代为背景的策略游戏。你不再扮演军师，而是亲自出任一方主公，掌管经济、武将、外交与军队，派遣部队攻城略地，直至一统天下",
       "download_url":"https://pan.quark.cn/s/317a305c9afc",
       "version_icon":"https://gitee.com/studycpp/newsanguowar/raw/master/pic/icon_large.webp",
       "version_picture":"https://gitee.com/studycpp/newsanguowar/raw/master/pic/cn1.webp",
-      "download_url2":"https://github.com/studycpp/newsanguowar/releases/download/v1.00/newsanguowar_v1.00.apk",
+      "download_url2":"https://github.com/studycpp/newsanguowar/releases/download/v2.10/newsanguowar_v2.10.apk",
       "version_icon2":"https://raw.githubusercontent.com/studycpp/newsanguowar/main/pic/icon_large.webp",
       "version_picture2":"https://raw.githubusercontent.com/studycpp/newsanguowar/main/pic/en1.webp"
     },
+    
     
     { "name":"RecordBloodPressure(记录血压)v1.02",
       "version_code":102,
